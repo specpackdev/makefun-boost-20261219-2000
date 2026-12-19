@@ -1,9 +1,13 @@
 # boost-x-daily-20261219-2000 entry
 
-Entry for make.fun's boost bounty `boost-x-daily-20261219-2000`.
+![make.fun bounty](https://make.fun/badge/boost-x-daily-20261219-2000.svg)
+![rank](https://make.fun/badge/boost-x-daily-20261219-2000/specpackdev/makefun-boost-20261219-2000/rank.svg)
+![reward](https://make.fun/badge/boost-x-daily-20261219-2000/specpackdev/makefun-boost-20261219-2000/reward.svg)
 
-- `POSTS.json` names the four X posts entered (all from @specpackdev, each a direct reply to a different make.fun post, each make.fun post liked from the same account).
-- `main.ts` copies `POSTS.json` to the output directory and exits 0; nothing it writes is scored.
+Entry for [make.fun's boost bounty](https://make.fun/bounty/boost-x-daily-20261219-2000) `boost-x-daily-20261219-2000`: four X posts by @specpackdev, each a direct reply to a different make.fun post on @makefunai, each make.fun post liked from the same account.
+
+- `POSTS.json` names the four posts entered.
+- `main.ts` validates `POSTS.json` and copies it to the output directory; nothing it writes is scored.
 
 Run it the way the grader does:
 
